@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kedai Kopi Artisan | Sejak 2018</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">Kedai Kopi</div>
+        <input type="checkbox" id="check">
+        <label for="check" class="hamburger-open">
+            <span></span><span></span><span></span>
+        </label>
+        <label for="check" class="menu-overlay"></label>
+
+        <div class="nav-container">
+            <div class="sidebar-header">
+                <span class="sidebar-brand">Menu Utama</span>
+                <label for="check" class="hamburger-close">×</label>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="nav-cta-mobile">
+                <a href="#" class="btn-glass-sidebar">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="nav-cta-desktop">
+            <a href="#" class="btn-glass">Pemesanan</a>
+        </div>
+    </nav>
+
+    <main class="main-screen">
+        <div class="hero-box-wide">
+            <div class="hero-blur-layer"></div>
+            <div class="hero-text">
+                <p class="tagline anim-fade-up">Kopi Artisan — Sejak 2018</p>
+                <h1 class="main-title anim-fade-up-delay-1">RASA YANG <br> TAK TERLUPAKAN</h1>
+                <p class="description anim-fade-up-delay-2">
+                    Dipetik tangan dari perkebunan tertinggi Sumatera. Setiap tegukan menceritakan perjalanan tanah, waktu, dan keahlian tanpa kompromi.
+                </p>
+                <div class="anim-fade-up-delay-3">
+                    <a href="#tentang" class="btn-about-glass">Tentang Kami</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="menu-section" id="menu">
+        <div class="menu-header" data-aos="fade-up">
+            <p class="tagline">Pilihan Terbaik</p>
+            <h2 class="section-title">MENU KAMI</h2>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="menu-img-box">
+                    <img src="../img/espresso.png" alt="Espresso">
+                </div>
+                <div class="menu-info">
+                    <h3>Espresso Intense</h3>
+                    <p>Ekstraksi murni biji kopi Arabika pilihan dengan aroma kuat.</p>
+                    <span class="price">Rp 25.000</span>
+                </div>
+            </div>
+
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="menu-img-box">
+                    <img src="../img/cappucino.jpg" alt="Cappuccino">
+                </div>
+                <div class="menu-info">
+                    <h3>Creamy Cappuccino</h3>
+                    <p>Perpaduan espresso, susu steam, dan foam lembut yang sempurna.</p>
+                    <span class="price">Rp 35.000</span>
+                </div>
+            </div>
+
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="menu-img-box">
+                    <img src="../img/vanilla latte.jpeg" alt="Latte">
+                </div>
+                <div class="menu-info">
+                    <h3>Vanilla Latte</h3>
+                    <p>Sentuhan manis vanilla dalam kelembutan kopi susu khas kami.</p>
+                    <span class="price">Rp 38.000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="tentang">
+        <div class="about-container">
+            <div class="about-img" data-aos="zoom-in-right">
+                <img src="../img/tentang.png" alt="Cerita Kami">
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <p class="tagline">Cerita Kami</p>
+                <h2 class="section-title">DIBALIK SETIAP TEGUKAN</h2>
+                <p class="description">
+                    Dimulai dari sebuah garasi kecil di tahun 2018, kami memiliki misi sederhana: membawa kopi kualitas kompetisi ke meja harian Anda.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h4>6+</h4>
+                        <p>Tahun Pengalaman</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>20+</h4>
+                        <p>Petani Lokal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+        <div class="contact-header" data-aos="fade-up">
+            <p class="tagline">Hubungi Kami</p>
+            <h2 class="section-title">LOKASI & KONTAK</h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-card">
+                    <h3>Alamat Kedai</h3>
+                    <p>Jl. Artisan Kopi No. 123, Jakarta Selatan, Indonesia</p>
+                </div>
+                <div class="info-card">
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Minggu: 09:00 - 23:00</p>
+                </div>
+            </div>
+            
+            <form class="contact-form" data-aos="fade-left">
+                <div class="form-group">
+                    <input type="text" placeholder="Nama Anda" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email Anda" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,   // Animasi akan jalan setiap kali scroll (naik/turun)
+            mirror: true   // Elemen akan beranimasi keluar/masuk saat scroll melewati batasnya
+        });
+    </script>
+</body>
+          </html>
+                                                
